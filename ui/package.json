@@ -1,0 +1,18 @@
+{
+  "name": "bracelance-wheel-ui",
+  "private": true,
+  "description": "The Bracelance Wheel popup, built into ../plugin/assets/. Run `npm run build` here after changing src/, and commit the built files.",
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "preact": "10.27.2"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "esbuild": "0.25.11",
+    "typescript": "5.9.3"
+  }
+}

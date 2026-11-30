@@ -1,0 +1,8 @@
+{
+  "framework": null,
+  "buildCommand": "node scripts/build-zip.mjs",
+  "outputDirectory": "public",
+  "headers": [
+    { "source": "/bracelance-wheel/(.*)", "headers": [{ "key": "Cache-Control", "value": "no-store" }] }
+  ]
+}
