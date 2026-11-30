@@ -1,0 +1,10 @@
+{
+  "name": "bracelance-wheel",
+  "private": true,
+  "description": "Bracelance Wheel: spin-the-wheel coupon plugin for bracelance.com (WooCommerce).",
+  "scripts": {
+    "ui": "cd ui && npm ci && npm run typecheck && npm run build",
+    "build": "node scripts/build-zip.mjs",
+    "lint:php": "for f in plugin/*.php; do php -l \"$f\" || exit 1; done"
+  }
+}
